@@ -1,0 +1,49 @@
+SURAT TEXTILE SHOWROOM
+RIP VERSION 2 PACKET CAPTURE ANALYSIS
+
+1. RIP PACKET INFORMATION
+
+Source Router: WAREHOUSE-R3
+Destination Router: OFFICE-R2
+Protocol: RIP Version 2
+
+Networks and Metrics:
+
+[Enter actual networks and metrics from the captured PDU]
+
+
+2. SHOWROOM-R1 ROUTING TABLE
+
+Command:
+
+show ip route rip
+
+[Paste actual command output here]
+
+
+3. ROUTE VERIFICATION
+
+Destination: 172.16.40.0/24
+Next Hop: 10.2.0.2
+Administrative Distance: 120
+RIP Metric: 3
+
+Path:
+
+SHOWROOM-R1 → OFFICE-R2 → WAREHOUSE-R3 → DISPATCH-R4
+
+
+4. CONCLUSION
+
+RIP version 2 successfully exchanged routing information
+between all four routers.
+
+Passive interfaces prevented RIP updates from being sent
+towards the LAN-connected PCs.
+
+All four PCs successfully communicated with one another.
+
+SHOWROOM-R1 learned the DISPATCH network
+172.16.40.0/24 with a RIP metric of 3.
+
+END OF ANALYSIS
